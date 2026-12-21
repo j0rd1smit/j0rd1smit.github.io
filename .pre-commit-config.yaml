@@ -16,7 +16,7 @@ repos:
   - id: mixed-line-ending
 
 - repo: https://github.com/macisamuele/language-formatters-pre-commit-hooks
-  rev: v2.13.0
+  rev: v2.17.0
   hooks:
   - id: pretty-format-toml
     args: [--autofix]
@@ -44,7 +44,7 @@ repos:
   - id: verify_data_matches_folder
     name: verify_data_matches_folder
     files: ^content/(blog|til)/.*/index\.md$
-    stages: [commit]
+    stages: [pre-commit]
     language: python
     additional_dependencies:
     - python-frontmatter==1.1.0
