@@ -19,8 +19,11 @@ jobs:
         fetch-depth: 1
         lfs: true
 
-    - uses: pre-commit/action@v2.0.3
-      if: github.event_name != 'pull_request'
+    - uses: actions/setup-python@v5
+      with:
+        python-version: '3.12'
+
+    - uses: pre-commit/action@v3.0.1
 
     - uses: actions/setup-node@v3
       with:
