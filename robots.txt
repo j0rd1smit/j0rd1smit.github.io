@@ -1,1 +1,5 @@
 User-agent: *
+Allow: /
+
+Sitemap: https://jordismit.com/sitemap.xml
+Sitemap: https://jordismit.com/my-dino/sitemap.xml
